@@ -14,7 +14,7 @@ import (
 
 	"github.com/kaspanet/kaspad/infrastructure/config"
 
-	"github.com/kaspanet/dnsseeder/version"
+	"github.com/syetynavestioxoto-sudo/dncoin-dnsseeder/version"
 	"github.com/pkg/errors"
 
 	"github.com/jessevdk/go-flags"
@@ -178,7 +178,7 @@ func loadConfig() (*ConfigFlags, error) {
 	}
 
 	// Manually enforce testnet 11 net params so we do not have to
-	// support this special network in kaspad.
+	// support this special network in DNCoin node.
 	if activeConfig.NetSuffix != 0 {
 		if !activeConfig.Testnet {
 			return nil, errors.New("The net suffix can only be used with testnet")
@@ -186,8 +186,8 @@ func loadConfig() (*ConfigFlags, error) {
 		if activeConfig.NetSuffix != 11 {
 			return nil, errors.New("The only supported explicit testnet net suffix is 11")
 		}
-		activeConfig.NetParams().DefaultPort = "16311"
-		activeConfig.NetParams().Name = "kaspa-testnet-11"
+		activeConfig.NetParams().DefaultPort = "26311"
+		activeConfig.NetParams().Name = "dnc-testnet-11"
 	}
 
 	activeConfig.AppDir = cleanAndExpandPath(activeConfig.AppDir)

@@ -2,7 +2,7 @@ package netadapter
 
 import (
 	"fmt"
-	"github.com/kaspanet/dnsseeder/version"
+	"github.com/syetynavestioxoto-sudo/dncoin-dnsseeder/version"
 	"sync"
 
 	"github.com/kaspanet/kaspad/app/protocol/common"

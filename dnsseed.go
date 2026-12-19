@@ -6,8 +6,8 @@ package main
 
 import (
 	"fmt"
-	"github.com/kaspanet/dnsseeder/checkversion"
-	"github.com/kaspanet/dnsseeder/netadapter"
+	"github.com/syetynavestioxoto-sudo/dncoin-dnsseeder/checkversion"
+	"github.com/syetynavestioxoto-sudo/dncoin-dnsseeder/netadapter"
 	"github.com/kaspanet/kaspad/app/protocol/common"
 	"net"
 	"os"
@@ -20,7 +20,7 @@ import (
 	"github.com/kaspanet/kaspad/infrastructure/config"
 	"github.com/pkg/errors"
 
-	"github.com/kaspanet/dnsseeder/version"
+	"github.com/syetynavestioxoto-sudo/dncoin-dnsseeder/version"
 	"github.com/kaspanet/kaspad/infrastructure/network/dnsseed"
 	"github.com/kaspanet/kaspad/util/panics"
 	"github.com/kaspanet/kaspad/util/profiling"

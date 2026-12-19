@@ -1,4 +1,4 @@
-module github.com/kaspanet/dnsseeder
+module github.com/syetynavestioxoto-sudo/dncoin-dnsseeder
 
 go 1.18
 
